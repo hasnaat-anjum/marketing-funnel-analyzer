@@ -1,0 +1,121 @@
+lead_id,name,email,channel,stage,entered_date,value,cost
+L-001,Emma Larsen,emma.larsen1@example.com,LinkedIn,Awareness,2026-10-06,81,15
+L-002,George Hassan,george.hassan2@example.com,Google Search,Intent,2026-11-22,280,7
+L-003,Sam Novak,sam.novak3@example.com,Instagram,Consideration,2026-11-24,262,9
+L-004,Zain Raza,zain.raza4@example.com,Google Search,Intent,2026-10-12,409,11
+L-005,Tara Novak,tara.novak5@example.com,Google Search,Awareness,2026-09-13,95,16
+L-006,Tara Meyer,tara.meyer6@example.com,Google Search,Intent,2026-11-22,550,25
+L-007,Hina Silva,hina.silva7@example.com,LinkedIn,Awareness,2026-09-09,55,29
+L-008,Lena Garcia,lena.garcia8@example.com,Google Search,Purchase,2026-10-13,633,16
+L-009,Farah Jones,farah.jones9@example.com,LinkedIn,Interest,2026-09-14,236,15
+L-010,Bruno Ahmed,bruno.ahmed10@example.com,Facebook Ads,Interest,2026-11-16,275,13
+L-011,George Reyes,george.reyes11@example.com,Google Search,Purchase,2026-11-02,1461,15
+L-012,Hina Larsen,hina.larsen12@example.com,Instagram,Interest,2026-11-02,167,4
+L-013,Emma Malik,emma.malik13@example.com,Instagram,Consideration,2026-11-28,335,5
+L-014,Usman Patel,usman.patel14@example.com,Instagram,Awareness,2026-09-07,64,4
+L-015,Qasim Novak,qasim.novak15@example.com,LinkedIn,Consideration,2026-09-25,455,22
+L-016,Farah Jones,farah.jones16@example.com,Instagram,Purchase,2026-09-21,901,8
+L-017,Rosa Malik,rosa.malik17@example.com,Google Search,Retention,2026-10-26,1265,10
+L-018,Hina Ahmed,hina.ahmed18@example.com,Google Search,Consideration,2026-11-07,335,14
+L-019,Rosa Patel,rosa.patel19@example.com,Facebook Ads,Purchase,2026-09-30,562,18
+L-020,Waqas Silva,waqas.silva20@example.com,Facebook Ads,Consideration,2026-11-28,426,9
+L-021,Ayesha Fischer,ayesha.fischer21@example.com,Facebook Ads,Retention,2026-11-18,631,13
+L-022,Bilal Hassan,bilal.hassan22@example.com,Instagram,Interest,2026-10-01,118,12
+L-023,Yara Fischer,yara.fischer23@example.com,Google Search,Retention,2026-11-10,1604,9
+L-024,Vera Iqbal,vera.iqbal24@example.com,LinkedIn,Consideration,2026-11-13,198,11
+L-025,Yara Raza,yara.raza25@example.com,Facebook Ads,Consideration,2026-11-04,181,15
+L-026,Farah Novak,farah.novak26@example.com,Google Search,Interest,2026-10-04,135,18
+L-027,Bilal Reyes,bilal.reyes27@example.com,Instagram,Interest,2026-09-19,240,3
+L-028,Carla Costa,carla.costa28@example.com,Instagram,Purchase,2026-10-08,1285,5
+L-029,Elif Jones,elif.jones29@example.com,Google Search,Awareness,2026-09-01,99,13
+L-030,George Ahmed,george.ahmed30@example.com,Facebook Ads,Consideration,2026-11-24,247,12
+L-031,Elif Malik,elif.malik31@example.com,LinkedIn,Intent,2026-09-19,738,24
+L-032,Chen Tan,chen.tan32@example.com,Google Search,Awareness,2026-11-05,60,10
+L-033,Chen Iqbal,chen.iqbal33@example.com,Google Search,Intent,2026-10-17,290,24
+L-034,Waqas Raza,waqas.raza34@example.com,LinkedIn,Consideration,2026-11-19,254,29
+L-035,Elif Chen,elif.chen35@example.com,Facebook Ads,Interest,2026-09-23,217,13
+L-036,Qasim Novak,qasim.novak36@example.com,Google Search,Consideration,2026-11-18,425,11
+L-037,Waqas Silva,waqas.silva37@example.com,Google Search,Retention,2026-10-10,2207,22
+L-038,Yara Dubois,yara.dubois38@example.com,LinkedIn,Retention,2026-11-28,736,11
+L-039,George Kaur,george.kaur39@example.com,Google Search,Interest,2026-11-22,283,15
+L-040,Bilal Khan,bilal.khan40@example.com,LinkedIn,Purchase,2026-11-24,1167,16
+L-041,Dev O'Brien,dev.obrien41@example.com,Facebook Ads,Purchase,2026-10-27,529,5
+L-042,Jana Meyer,jana.meyer42@example.com,Google Search,Consideration,2026-10-30,215,6
+L-043,Carla Patel,carla.patel43@example.com,Google Search,Purchase,2026-10-20,616,12
+L-044,Amara O'Brien,amara.obrien44@example.com,Google Search,Purchase,2026-09-28,846,10
+L-045,Bruno Jones,bruno.jones45@example.com,Google Search,Interest,2026-09-14,156,11
+L-046,Marcus Raza,marcus.raza46@example.com,Facebook Ads,Interest,2026-10-05,106,9
+L-047,Farah Fischer,farah.fischer47@example.com,Facebook Ads,Purchase,2026-10-30,536,11
+L-048,Yara Raza,yara.raza48@example.com,Facebook Ads,Awareness,2026-11-16,105,14
+L-049,Ivan Ahmed,ivan.ahmed49@example.com,Instagram,Consideration,2026-11-16,445,5
+L-050,Vera Raza,vera.raza50@example.com,Referral,Consideration,2026-11-18,370,0
+L-051,Vera Iqbal,vera.iqbal51@example.com,LinkedIn,Interest,2026-09-22,229,17
+L-052,Vera Costa,vera.costa52@example.com,Facebook Ads,Interest,2026-10-12,149,16
+L-053,George Iqbal,george.iqbal53@example.com,LinkedIn,Intent,2026-10-09,561,17
+L-054,George Malik,george.malik54@example.com,LinkedIn,Consideration,2026-10-30,376,29
+L-055,Jana Hassan,jana.hassan55@example.com,Instagram,Purchase,2026-10-11,781,12
+L-056,Tara Chen,tara.chen56@example.com,Google Search,Awareness,2026-09-06,81,20
+L-057,Priya Costa,priya.costa57@example.com,Instagram,Interest,2026-11-25,283,8
+L-058,Zain Iqbal,zain.iqbal58@example.com,Facebook Ads,Awareness,2026-09-01,146,6
+L-059,Rosa Hassan,rosa.hassan59@example.com,Google Search,Awareness,2026-11-06,109,6
+L-060,Nadia Dubois,nadia.dubois60@example.com,Google Search,Consideration,2026-11-15,463,21
+L-061,Usman Hassan,usman.hassan61@example.com,Instagram,Purchase,2026-11-26,1367,9
+L-062,Dev Dubois,dev.dubois62@example.com,Facebook Ads,Consideration,2026-10-18,321,13
+L-063,Waqas Garcia,waqas.garcia63@example.com,Google Search,Awareness,2026-09-30,99,9
+L-064,George Iqbal,george.iqbal64@example.com,Google Search,Interest,2026-10-22,206,6
+L-065,Carla Iqbal,carla.iqbal65@example.com,Facebook Ads,Retention,2026-11-28,1111,15
+L-066,Priya Khan,priya.khan66@example.com,Instagram,Intent,2026-11-28,529,8
+L-067,Tara Dubois,tara.dubois67@example.com,Facebook Ads,Interest,2026-10-26,219,7
+L-068,Ivan Costa,ivan.costa68@example.com,Google Search,Retention,2026-11-28,872,6
+L-069,Ivan Iqbal,ivan.iqbal69@example.com,Facebook Ads,Interest,2026-10-19,294,15
+L-070,Zain Khan,zain.khan70@example.com,Facebook Ads,Purchase,2026-11-16,440,4
+L-071,Hina Ali,hina.ali71@example.com,Facebook Ads,Awareness,2026-09-03,129,7
+L-072,Tara Tan,tara.tan72@example.com,Instagram,Intent,2026-11-28,627,4
+L-073,Marcus O'Brien,marcus.obrien73@example.com,Referral,Intent,2026-10-02,569,0
+L-074,Waqas Silva,waqas.silva74@example.com,Google Search,Awareness,2026-11-20,81,8
+L-075,Vera Meyer,vera.meyer75@example.com,LinkedIn,Consideration,2026-09-25,422,21
+L-076,Nadia Meyer,nadia.meyer76@example.com,Google Search,Consideration,2026-10-24,400,8
+L-077,Omar Iqbal,omar.iqbal77@example.com,LinkedIn,Purchase,2026-11-20,1402,23
+L-078,Hina Jones,hina.jones78@example.com,Referral,Consideration,2026-10-20,292,0
+L-079,Farah Sharma,farah.sharma79@example.com,Instagram,Consideration,2026-10-28,403,7
+L-080,Waqas Novak,waqas.novak80@example.com,Google Search,Interest,2026-10-11,171,24
+L-081,Yara Iqbal,yara.iqbal81@example.com,Instagram,Awareness,2026-09-25,60,5
+L-082,Chen Silva,chen.silva82@example.com,Instagram,Consideration,2026-10-19,379,2
+L-083,Lena Sharma,lena.sharma83@example.com,Google Search,Interest,2026-10-08,269,23
+L-084,Jana Novak,jana.novak84@example.com,Instagram,Consideration,2026-11-08,382,6
+L-085,Yara Dubois,yara.dubois85@example.com,Google Search,Awareness,2026-09-25,90,8
+L-086,Dana Garcia,dana.garcia86@example.com,Referral,Intent,2026-10-15,787,0
+L-087,Ivan Ahmed,ivan.ahmed87@example.com,Facebook Ads,Interest,2026-09-29,103,7
+L-088,Jana Sharma,jana.sharma88@example.com,Google Search,Consideration,2026-09-29,156,23
+L-089,Bruno Chen,bruno.chen89@example.com,Instagram,Consideration,2026-10-02,394,3
+L-090,Chen Hassan,chen.hassan90@example.com,Facebook Ads,Consideration,2026-11-19,226,12
+L-091,Jana Fischer,jana.fischer91@example.com,Google Search,Consideration,2026-11-06,380,19
+L-092,Zain Garcia,zain.garcia92@example.com,Facebook Ads,Interest,2026-11-21,256,6
+L-093,Rosa Chen,rosa.chen93@example.com,LinkedIn,Interest,2026-09-15,161,13
+L-094,Priya Silva,priya.silva94@example.com,Google Search,Awareness,2026-10-28,138,24
+L-095,Elif Novak,elif.novak95@example.com,Google Search,Interest,2026-10-16,118,12
+L-096,Usman Ali,usman.ali96@example.com,LinkedIn,Consideration,2026-10-07,428,15
+L-097,Omar O'Brien,omar.obrien97@example.com,Facebook Ads,Purchase,2026-09-28,1199,6
+L-098,Yara Raza,yara.raza98@example.com,Facebook Ads,Intent,2026-10-26,290,16
+L-099,Sam Khan,sam.khan99@example.com,LinkedIn,Interest,2026-09-17,272,26
+L-100,Elif Novak,elif.novak100@example.com,Referral,Intent,2026-10-20,781,0
+L-101,Vera Smith,vera.smith101@example.com,Google Search,Retention,2026-11-28,1182,15
+L-102,Bruno Dubois,bruno.dubois102@example.com,Google Search,Interest,2026-11-09,269,17
+L-103,Carla Malik,carla.malik103@example.com,Google Search,Consideration,2026-10-24,209,17
+L-104,Lena Tan,lena.tan104@example.com,Google Search,Intent,2026-11-28,442,21
+L-105,Elif Silva,elif.silva105@example.com,Referral,Consideration,2026-11-03,286,0
+L-106,Ayesha Dubois,ayesha.dubois106@example.com,Instagram,Purchase,2026-11-16,936,10
+L-107,Usman Ali,usman.ali107@example.com,Facebook Ads,Awareness,2026-09-15,109,6
+L-108,Emma Costa,emma.costa108@example.com,Instagram,Retention,2026-11-14,1435,10
+L-109,Ivan Khan,ivan.khan109@example.com,Google Search,Retention,2026-11-28,2413,21
+L-110,Khalid Dubois,khalid.dubois110@example.com,Facebook Ads,Intent,2026-11-28,745,14
+L-111,Hina Iqbal,hina.iqbal111@example.com,Referral,Consideration,2026-11-10,272,0
+L-112,Emma Sharma,emma.sharma112@example.com,Google Search,Interest,2026-11-08,198,25
+L-113,Carla Jones,carla.jones113@example.com,Google Search,Awareness,2026-11-15,92,8
+L-114,Emma Chen,emma.chen114@example.com,Google Search,Consideration,2026-11-04,359,25
+L-115,Khalid Reyes,khalid.reyes115@example.com,Instagram,Purchase,2026-10-29,1392,8
+L-116,Nadia Smith,nadia.smith116@example.com,Referral,Purchase,2026-11-18,765,0
+L-117,Khalid Ahmed,khalid.ahmed117@example.com,Referral,Intent,2026-10-02,279,0
+L-118,Sam Kaur,sam.kaur118@example.com,Facebook Ads,Interest,2026-10-30,162,16
+L-119,Tara Kaur,tara.kaur119@example.com,Google Search,Awareness,2026-09-11,128,17
+L-120,Omar Novak,omar.novak120@example.com,Facebook Ads,Consideration,2026-11-23,386,11
